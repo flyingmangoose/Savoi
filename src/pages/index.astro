@@ -151,6 +151,33 @@ const description = 'Savoi builds bespoke software by sitting with your team, le
           <a href="/irma" class="btn btn-secondary">Read Irma's File</a>
         </div>
       </div>
+
+      <div class="caserow">
+        <div class="caserow-head reveal">
+          <span class="label caserow-k">§ 02.A · On File</span>
+          <h2 class="caserow-title">The same process, in three places.</h2>
+          <a href="/case-studies" class="caserow-all label">All case files →</a>
+        </div>
+        <div class="caserow-grid">
+          {[
+            { no: '001', who: 'Our own firm', line: 'The operations agent that has run our back office since 2025.', stamp: 'Proven', cls: 'stamp-green', href: '/irma' },
+            { no: '002', who: 'Global plywood manufacturer', line: 'A trading desk that gets answers from its own CRM and inventory instead of interrupting its senior people.', stamp: 'Case Verified', cls: 'stamp-green', href: '/case-studies/plywood-manufacturer' },
+            { no: '003', who: 'Municipal court', line: 'A case management system written from how the clerks actually work.', stamp: 'In Evaluation', cls: '', href: '/case-studies/municipal-court' },
+          ].map((c) => (
+            <a href={c.href} class="casecard reveal">
+              <span class="casecard-tab label">FILE {c.no}</span>
+              <span class="casecard-body">
+                <span class="casecard-who label">{c.who}</span>
+                <span class="casecard-line">{c.line}</span>
+                <span class="casecard-foot">
+                  <span class={`stamp ${c.cls}`}>{c.stamp}</span>
+                  <span class="casecard-open label">Open →</span>
+                </span>
+              </span>
+            </a>
+          ))}
+        </div>
+      </div>
     </div>
   </section>
 
@@ -402,7 +429,7 @@ const description = 'Savoi builds bespoke software by sitting with your team, le
         <span class="stamp stamp-green stamp-animate">Case Verified</span>
         <p class="changes-proof-text">
           We have run this process on our own firm, for a global plywood manufacturer whose trading desk now gets answers from the system instead of interrupting its senior people, and for a municipal court, where we wrote down how the clerks actually work and built a case management system from it that the court is now evaluating.
-          <a href="/case-studies" class="changes-proof-link">Read the case study →</a>
+          <a href="/case-studies" class="changes-proof-link">Read the case files →</a>
         </p>
       </div>
     </div>
@@ -808,4 +835,22 @@ const description = 'Savoi builds bespoke software by sitting with your team, le
     .ptr-slot { padding-left: 0; padding-top: 2rem; }
     .ptr-badge img { width: 200px; }
   }
+
+  /* Case row under the Irma exchange */
+  .caserow { margin-top: 4rem; padding-top: 3rem; border-top: 1px solid var(--ink-soft); }
+  .caserow-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 1rem 1.5rem; margin-bottom: 2rem; }
+  .caserow-k { color: var(--file-tab); }
+  .caserow-title { font-size: clamp(1.375rem, 2.6vw, 1.875rem); font-weight: 700; color: var(--paper); margin: 0; flex: 1; }
+  .section-dark a.caserow-all { color: var(--paper); border-bottom: 1px solid var(--classification-soft); text-decoration: none; }
+  .caserow-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .section-dark a.casecard { display: flex; flex-direction: column; text-decoration: none; color: var(--ink); transition: transform 200ms; }
+  .section-dark a.casecard:hover { transform: translateY(-2px); color: var(--ink); }
+  .casecard-tab { align-self: flex-start; background: var(--file-tab); color: var(--ink); padding: 0.4rem 0.9rem; font-weight: 600; }
+  .casecard-body { flex: 1; display: flex; flex-direction: column; gap: 0.75rem; background: var(--paper); border-top: 2px solid var(--file-tab); padding: 1.25rem 1.25rem 1.5rem; }
+  .casecard-who { color: var(--classification); }
+  .casecard-line { font-size: 1rem; line-height: 1.6; color: var(--ink); flex: 1; }
+  .casecard-foot { display: flex; align-items: center; justify-content: space-between; margin-top: 1rem; }
+  .casecard-foot .stamp { font-size: 0.6875rem; padding: 0.35rem 0.7rem; }
+  .casecard-open { color: var(--ink); }
+  @media (max-width: 900px) { .caserow-grid { grid-template-columns: 1fr; } }
 </style>

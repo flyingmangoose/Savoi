@@ -1,7 +1,7 @@
 ---
-import Base from '../layouts/Base.astro';
-import CTA from '../components/CTA.astro';
-import WorkflowDiagram from '../components/WorkflowDiagram.astro';
+import Base from '../../layouts/Base.astro';
+import CTA from '../../components/CTA.astro';
+import WorkflowDiagram from '../../components/WorkflowDiagram.astro';
 
 const title = 'Case Study · A Global Plywood Manufacturer | Savoi.ai';
 const description = 'How we sat with a plywood trading desk, wrote down how it actually decides, and built a bespoke system that answers from its own CRM and inventory on a machine in its building.';
@@ -22,7 +22,7 @@ const deliverables = [
 ];
 ---
 
-<Base title={title} description={description} fileNo="SAVOI-005" classification="CASE FILE · VERIFIED">
+<Base title={title} description={description} fileNo="SAVOI-005-002" classification="CASE FILE · VERIFIED">
   <section class="section section-dark page-hero">
     <div class="container">
       <div class="page-meta label">FILE 05 · CASE FILE 002</div>
@@ -172,6 +172,9 @@ const deliverables = [
         <p class="matters-link-line">
           <a href="/#sovereignty-note">More on why custody matters →</a>
         </p>
+        <p class="matters-link-line">
+          <a href="/case-studies">← Back to the case files</a>
+        </p>
       </div>
     </div>
   </section>
@@ -179,7 +182,7 @@ const deliverables = [
   <CTA
     headline="Want a system built this way for your business?"
     subtext="Book a call and walk us through how your business runs, and we will tell you plainly whether a bespoke build makes sense and what the thin first version would look like."
-    fileNo="SAVOI-005 / CTA"
+    fileNo="SAVOI-005-002 / CTA"
   />
 </Base>
 

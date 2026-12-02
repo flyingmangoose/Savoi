@@ -1,0 +1,145 @@
+---
+import Base from '../../layouts/Base.astro';
+import CTA from '../../components/CTA.astro';
+
+const title = 'Case Files | Proof of the Savoi Process | Savoi.ai';
+const description = 'Every system here was written down from how the work actually gets done before any of it was built. Each case file says exactly where it stands.';
+
+const files = [
+  {
+    no: '001',
+    sector: 'Our own firm · Operations',
+    name: 'Irma, the operations agent',
+    line: 'The operations agent that has run our back office since 2025.',
+    stamp: 'Proven',
+    stampClass: 'stamp-green',
+    href: '/irma',
+  },
+  {
+    no: '002',
+    sector: 'Manufacturing · Trading desk',
+    name: 'A global plywood manufacturer',
+    line: 'A trading desk that gets answers from its own CRM and inventory instead of interrupting its senior people.',
+    stamp: 'Case Verified',
+    stampClass: 'stamp-green',
+    href: '/case-studies/plywood-manufacturer',
+  },
+  {
+    no: '003',
+    sector: 'Local government · Courts',
+    name: 'A municipal court',
+    line: 'A case management system written from how the clerks actually work.',
+    stamp: 'In Evaluation',
+    stampClass: '',
+    href: '/case-studies/municipal-court',
+  },
+];
+---
+
+<Base title={title} description={description} fileNo="SAVOI-005" date="2026.12.02" classification="CASE FILES · INDEX">
+  <section class="section section-dark page-hero">
+    <div class="container">
+      <div class="page-meta label">FILE 05 · PROOF · THREE FILES OPEN</div>
+      <h1 class="page-title reveal">The case files</h1>
+      <p class="page-lede reveal">
+        Every system here was written down from how the work actually gets done before any of it
+        was built. Each file says exactly where it stands.
+      </p>
+    </div>
+  </section>
+
+  <section class="section paper-texture">
+    <div class="container">
+      <div class="rule-label reveal"><span>§ 01 · The Drawer</span></div>
+      <ol class="drawer">
+        {files.map((f, i) => (
+          <li class="folder reveal">
+            <div class="folder-tab label" style={`margin-left: ${i * 15}%`}>FILE {f.no}</div>
+            <a href={f.href} class="folder-body">
+              <div class="folder-main">
+                <div class="folder-sector label">{f.sector}</div>
+                <h2 class="folder-name">{f.name}</h2>
+                <p class="folder-line">{f.line}</p>
+              </div>
+              <div class="folder-side">
+                <span class={`stamp ${f.stampClass}`}>{f.stamp}</span>
+                <span class="folder-open label">Open file →</span>
+              </div>
+            </a>
+          </li>
+        ))}
+      </ol>
+
+      <div class="also reveal">
+        <div class="also-k label">Also in build</div>
+        <div class="also-v">
+          <p>A fund accounting ledger for a city government, working as a demo.</p>
+          <p>A budget preparation app for towns and counties.</p>
+          <p class="also-note label">
+            No file yet. They get one when a client is using them. <a href="/what-we-build">See What We Build →</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CTA
+    headline="Want a file opened on your business?"
+    subtext="Book a call and walk us through how your business runs, and we will tell you plainly whether a bespoke build makes sense and what the thin first version would look like."
+    fileNo="SAVOI-005 / CTA"
+  />
+</Base>
+
+<style>
+  .page-hero { padding: 5rem 0 4rem; }
+  .page-meta { color: var(--file-tab); margin-bottom: 1rem; }
+  .page-title { font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 800; margin-bottom: 1rem; }
+  .page-lede { font-size: 1.0625rem; line-height: 1.7; color: var(--ink-faint); max-width: 620px; }
+
+  .drawer { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; gap: 2rem; }
+  .folder-tab {
+    display: inline-block;
+    background: var(--file-tab);
+    color: var(--ink);
+    padding: 0.4rem 1rem;
+    font-weight: 600;
+  }
+  .folder-body {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 2rem;
+    align-items: center;
+    padding: 1.75rem 1.5rem;
+    background: rgba(184, 148, 90, 0.12);
+    border-top: 2px solid var(--file-tab);
+    border-bottom: 1px solid var(--rule);
+    color: var(--ink);
+    text-decoration: none;
+    transition: background 200ms, transform 200ms;
+  }
+  .folder-body:hover { background: rgba(184, 148, 90, 0.2); transform: translateY(-1px); }
+  .folder-sector { color: var(--classification); margin-bottom: 0.5rem; }
+  .folder-name { font-size: clamp(1.375rem, 2.5vw, 1.75rem); font-weight: 700; margin: 0 0 0.5rem; }
+  .folder-line { font-size: 1rem; line-height: 1.6; color: var(--ink-soft); margin: 0; max-width: 560px; }
+  .folder-side { display: flex; flex-direction: column; align-items: flex-end; gap: 1rem; }
+  .folder-open { color: var(--ink); border-bottom: 1px solid var(--classification); padding-bottom: 0.15rem; }
+
+  .also {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    gap: 2rem;
+    margin-top: 3.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px dashed var(--rule);
+  }
+  .also-k { color: var(--ink-muted); }
+  .also-v p { font-size: 1rem; line-height: 1.6; color: var(--ink-soft); margin: 0 0 0.5rem; }
+  .also-v .also-note { color: var(--ink-muted); margin-top: 1rem; }
+
+  @media (max-width: 700px) {
+    .folder-tab { margin-left: 0 !important; }
+    .folder-body { grid-template-columns: 1fr; gap: 1.25rem; }
+    .folder-side { flex-direction: row; align-items: center; justify-content: space-between; }
+    .also { grid-template-columns: 1fr; gap: 0.75rem; }
+  }
+</style>
