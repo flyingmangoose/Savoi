@@ -127,7 +127,7 @@ const deliverables = [
       <div class="hood-grid">
         <div class="hood reveal">
           <div class="hood-k label">WHERE IT RUNS</div>
-          <div class="hood-v">A dedicated machine at the client's own site, running as a system service. None of it runs in a third-party cloud.</div>
+          <div class="hood-v">A dedicated machine at the client's own site, running as a system service. Its memory, knowledge base and logs live on that machine rather than in a vendor's account. It calls commercial language models for the reasoning, and it switches to a second model provider on its own if the first one is unavailable.</div>
         </div>
         <div class="hood reveal">
           <div class="hood-k label">WHAT IT READS</div>
@@ -143,8 +143,10 @@ const deliverables = [
         </div>
       </div>
       <p class="hood-note reveal">
-        Phase two is in build: a sales management layer covering rep coaching, cadence
-        discipline, and daily briefings to the desk.
+        Phase two is in build: a management layer that holds the goals the desk is working
+        toward, reads the CRM and market data, and passes priorities to the system the traders
+        already talk to. Management gets its own private view, so the numbers meant for
+        management stay with management while the desk still gets steered toward the right outcome.
       </p>
     </div>
   </section>
@@ -162,8 +164,8 @@ const deliverables = [
           when to walk. That is decades of judgment, and it is the reason they win business their competitors do not.
         </p>
         <p class="matters-text">
-          All of it is now encoded, which is exactly why it runs on a machine in their
-          building rather than in a vendor's cloud. The knowledge base is on their disk,
+          All of it is now encoded, which is exactly why the system runs on a machine in their
+          building rather than in a vendor's account. The knowledge base is on their disk,
           in files they can open. Every connection uses their own credentials, read-only.
           <em>The day this engagement ends, everything it learned stays where it is.</em>
         </p>

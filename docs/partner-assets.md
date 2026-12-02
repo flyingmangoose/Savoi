@@ -1,0 +1,14 @@
+# Partner artwork sources (do not edit these files)
+
+## SpaceXSI
+- Files: public/partners/spacexsi/SpaceXSI_PartnerLockup_TransformationPartner_{Dark,Light}_Clear_{1442x252,2884x504}.png (1x and 2x for srcset)
+- PNG only on the site: the kit's SVGs set the wordmark as live text in SpaceXSI's own font ('X VF') with a system sans fallback, so a browser without that font would draw the badge in the wrong type. The PNGs are rendered correctly and are used unmodified.
+- Source: SpaceXSI Partner Portal (EULER), Content > "Transformation Partner Badges" (Transformation Partner_SpaceXSI.zip), downloaded Dec 2, 2026. Unmodified copies.
+- Rules: SpaceXSI "Partner Brand & Content Guidelines", effective Oct 19, 2026 (Partner Portal, Content). No edits, recoloring, cropping or effects. Dark_Clear (white mark) on ink grounds, Light_Clear (black mark) on paper grounds. Clear space from the Savoi mark; never merge into one lockup; Savoi logo at least as large as the badge. First reference in writing: "registered SpaceX Super Intelligence Transformation Partner".
+
+## Anthropic
+- No Anthropic or Claude artwork in the repo, on purpose. Avero LLC's Claude Partner Network status is Registered (Services Program, program status Active), checked in the Anthropic Partner Hub (EULER) on Dec 2, 2026.
+- Anthropic's partner FAQ in the Hub (https://eulerapp.com/partners?dl_type=content&dl_id=1784824355928x945733290278605600): the partner badge and "Anthropic Partner" or "Claude Partner" as a status claim start at Certified (at least 3 active certified individuals). Registered firms should hold off on the badge. Allowed now: describing our services, naming the Claude or Anthropic products we work with, publicising certifications our people hold, and saying we are working toward a partnership with Anthropic.
+- Co-Marketing Guidelines, Nov 2026 (https://eulerapp.com/partners?dl_type=content&dl_id=1780640880119x981189072944889900): do not use the Claude or Anthropic logos; first reference to the models is "Claude, powered by Anthropic"; full model names; no "strategic partner" or "partnership" beyond earned tier language. Badge rules for when we qualify: official badge for the current tier only, clear space 2x the tier-name height, minimum 300 px on the longest edge (chip 90 px), separate from our logo, one Claude Partner Network badge per page, no recolor, rotate, shadow or redraw.
+- Approved tier lines (CPN Services Track Launch Guidance, https://eulerapp.com/partners?dl_type=content&dl_id=1780618304144x656853878692380700) exist only for Select, Preferred and Global Premier, for example "[Firm] is a Select partner in the Claude Partner Network Services Track."
+- When the firm reaches Certified, the badge appears in the Hub under Content > Partner Badges. Contact: partner-support@anthropic.com (listed in the Hub).

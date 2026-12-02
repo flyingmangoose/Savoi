@@ -3,14 +3,16 @@ import Base from '../layouts/Base.astro';
 import CTA from '../components/CTA.astro';
 
 const title = 'What We Build · Bespoke Systems Built Around How Your Business Runs | Savoi.ai';
-const description = 'What a bespoke Savoi system does, from knowing your products and pricing rules to working inside your CRM and ERP, with AI agents built in only where they are the right tool.';
+const description = 'What Savoi builds today: business applications and case systems, AI agents on your company data, data integrations, finance and budget apps, client access, calling agents, agentic infrastructure and AI strategy, each backed by work already built.';
 const capabilities = [
-  { num: '01', title: 'Built From Your Requirements', desc: 'Every system starts with requirements written alongside the people who do the work, so what gets built reflects how your business really runs, exceptions included, rather than how a product thinks a business like yours ought to run.' },
-  { num: '02', title: 'It Knows Your Business', desc: 'Your products, your customers, your pricing rules and the judgment calls your senior people make every day end up written into the system, which means it does not start from zero every time someone asks it something.' },
-  { num: '03', title: 'It Works in Your Tools', desc: 'Your CRM, ERP, email, Slack or Teams, calendar and inventory system are where the work already happens, so that is where the system does its work and reports back, with nothing new for your team to log into.' },
-  { num: '04', title: 'Agents Where They Fit', desc: 'When part of the job needs judgment over messy inputs, like reading a bill or drafting a reply, we build an AI agent into the system for that piece, and when a plain rule or a scheduled report does it better, that is what we build instead.' },
-  { num: '05', title: 'It Runs on Its Own', desc: 'Scheduled work, monitoring, follow-ups and alerts that need to happen every day or every week happen on schedule, so nobody on your team has to remember to kick them off.' },
-  { num: '06', title: 'You Stay in Control', desc: 'Anything involving pricing, commitments or big decisions can require a person to approve it first, and you decide where that line sits and what the system is allowed to do on its own.' },
+  { num: '01', title: 'Business Applications and Case Systems', desc: 'Full applications built around one workflow, with roles, records, rules and an audit trail, so the spreadsheets that grew up around the old system can be retired. Built so far: a court case management system with payment plans, state reporting review and a bench view for the judge, now in evaluation with a municipal court, and the project and staffing tracker our own firm runs on.' },
+  { num: '02', title: 'AI Agents on Your Company Data', desc: 'Agents that answer and act from your CRM, ERP, inventory, mailbox and documents, inside Slack or Teams, read-only unless you approve more. Built so far: a trading-desk assistant at a global manufacturer that reads the CRM and inventory live, and the operations agent that has run our own back office since 2025.' },
+  { num: '03', title: 'Data Integrations', desc: 'Connections that keep your CRM, ERP, accounting, inventory and document systems in step, so every report and every tool starts from the same numbers instead of a copy someone exported last week. Built so far: live syncs across a CRM, an inventory system, an accounting system, a document library and our internal planning tools.' },
+  { num: '04', title: 'Finance, Budget and Forecast Apps', desc: 'Cash forecasting, budget and reporting tools that tie back to your books rather than to a spreadsheet only one person understands. Built so far: the cash forecast our own firm runs on, with actuals tied to the accounting system and scenario cases, and bills filed straight into the books by our operations agent. In build: a fund accounting ledger for a city government, working as a demo with more than 1,200 automated tests, and a budget preparation app for towns and counties.' },
+  { num: '05', title: 'Client and Partner Access', desc: 'Views for clients, partners or the public that show each outside person only what they are cleared to see. Built so far: a project assistant for a client\'s leadership that answers only from dated, reported facts, and public portal screens inside the court system.' },
+  { num: '06', title: 'Voice and Calling Agents', desc: 'Phone agents that place and answer calls on your own number, work from an approved call list, respect do-not-call holds, and stop the moment the person who owns them says so. Built so far: the calling agents our own firm uses for sales calls and errands.' },
+  { num: '07', title: 'Agentic Infrastructure', desc: 'The machinery your agents run on: hosting on hardware you own, model routing with automatic fallback to a second provider, separate access for different teams, approval gates, backups and one-step rollback. Built so far: the on-site deployment behind the trading-desk assistant, where traders and management see different things.' },
+  { num: '08', title: 'AI Strategy and Roadmaps', desc: 'A plain view of where AI will and will not pay off in your business, which processes to start with and what has to be true before you scale, delivered on its own or as the Diagnostic that opens a build.' },
 ];
 
 const phases = [
@@ -29,7 +31,7 @@ const phases = [
       <h1 class="page-title reveal">Bespoke Systems Built Around How Your Business Runs</h1>
       <p class="page-subtitle reveal">
         We sit with your team until we understand how the business really runs, and then we build a system around it, put AI agents inside it wherever they are the right tool for a piece of the work, and
-        hand you the whole thing to own, including the code, the harness that runs it and the data.
+        hand you the whole thing to own, including the code, the harness that runs it and the data. Everything listed below is something we have already built and can point to.
       </p>
     </div>
   </section>
@@ -37,7 +39,7 @@ const phases = [
   <!-- CORE CAPABILITIES -->
   <section class="section paper-texture">
     <div class="container">
-      <div class="rule-label reveal"><span>§ 01 · What a Bespoke System Can Do</span></div>
+      <div class="rule-label reveal"><span>§ 01 · What We Build Today</span></div>
       <div class="grid grid-2">
         {capabilities.map((cap) => (
           <div class="doc-card cap-card reveal">
