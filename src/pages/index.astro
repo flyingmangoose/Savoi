@@ -451,6 +451,43 @@ const description = 'Savoi builds bespoke software by sitting with your team, le
     </div>
   </section>
 
+  <!-- ════════ PARTNERS ════════ -->
+  <section class="section paper-texture" id="partners">
+    <div class="container">
+      <div class="rule-label reveal"><span>§ 08 · Who We Build With</span></div>
+      <div class="ptr-grid">
+        <div class="ptr-lead reveal">
+          <div class="ptr-wordmark" aria-label="Savoi.ai">SAVOI<span class="ptr-wordmark-dot">.</span><span class="ptr-wordmark-ai">AI</span></div>
+          <p class="ptr-text">
+            Savoi is a registered SpaceX Super Intelligence Transformation Partner. We also build on Claude,
+            powered by Anthropic, and are working toward a partnership with Anthropic through the Claude
+            Partner Network.
+          </p>
+          <p class="ptr-note">Savoi is an independent company. Our services, terms and warranties are our own.</p>
+        </div>
+        <div class="ptr-panel reveal">
+          <div class="ptr-slot">
+            <div class="ptr-k label">PARTNER 01</div>
+            <div class="ptr-badge">
+              <img
+                src="/partners/spacexsi/SpaceXSI_PartnerLockup_TransformationPartner_Light_Clear_1442x252.png"
+                srcset="/partners/spacexsi/SpaceXSI_PartnerLockup_TransformationPartner_Light_Clear_1442x252.png 1x, /partners/spacexsi/SpaceXSI_PartnerLockup_TransformationPartner_Light_Clear_2884x504.png 2x"
+                width="1442" height="252"
+                alt="SpaceX Super Intelligence Transformation Partner"
+                loading="lazy"
+              />
+            </div>
+          </div>
+          <div class="ptr-slot ptr-slot-2">
+            <div class="ptr-k label">ALSO BUILT ON</div>
+            <div class="ptr-name">Claude, powered by Anthropic</div>
+            <p class="ptr-sub">Working toward a Claude Partner Network partnership.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ════════ FINAL CTA ════════ -->
   <CTA
     headline="Let's scope the system you wish existed."
@@ -739,5 +776,36 @@ const description = 'Savoi builds bespoke software by sitting with your team, le
   @media (max-width: 600px) {
     .proof-card { padding: 1.75rem; }
     .proof-header { flex-direction: column; gap: 1rem; }
+  }
+
+  /* PARTNERS */
+  .ptr-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 3.5rem; align-items: start; margin-top: 2.5rem; }
+  .ptr-wordmark {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 3.5rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    line-height: 1;
+    color: var(--ink);
+    margin-bottom: 1.75rem;
+  }
+  .ptr-wordmark-dot { color: var(--file-tab); margin: 0 0.15em; }
+  .ptr-wordmark-ai { color: var(--file-tab); font-weight: 500; }
+  .ptr-text { font-size: 1.1875rem; line-height: 1.65; color: var(--ink); max-width: 46ch; margin-bottom: 1.25rem; }
+  .ptr-note { font-family: 'JetBrains Mono', monospace; font-size: 0.8125rem; line-height: 1.6; color: var(--ink-muted); max-width: 52ch; margin: 0; }
+  .ptr-panel { border-left: 1px solid var(--rule); }
+  .ptr-slot { padding: 0.25rem 0 2rem 2.25rem; }
+  .ptr-slot-2 { border-top: 1px solid var(--rule); padding-top: 2rem; padding-bottom: 0.25rem; }
+  .ptr-k { color: var(--ink-muted); margin-bottom: 1.25rem; }
+  .ptr-badge { padding: 1.25rem 1.25rem 0.5rem 0; }
+  .ptr-badge img { display: block; width: 240px; max-width: 100%; height: auto; }
+  .ptr-name { font-family: 'Spectral', serif; font-size: 1.25rem; font-weight: 700; color: var(--ink); margin-bottom: 0.375rem; }
+  .ptr-sub { font-family: 'JetBrains Mono', monospace; font-size: 0.8125rem; line-height: 1.6; color: var(--ink-muted); margin: 0; }
+  @media (max-width: 860px) {
+    .ptr-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .ptr-wordmark { font-size: 2.75rem; }
+    .ptr-panel { border-left: 0; border-top: 1px solid var(--rule); }
+    .ptr-slot { padding-left: 0; padding-top: 2rem; }
+    .ptr-badge img { width: 200px; }
   }
 </style>
