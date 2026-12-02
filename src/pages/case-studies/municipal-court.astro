@@ -1,0 +1,206 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const title = 'Case File 003 · A Municipal Court | Savoi.ai';
+const description = 'How we sat with a municipal court clerk\'s office, wrote down how the court actually works, and built a case management system from it that the court is now evaluating.';
+
+const deliverables = [
+  { name: 'One account per person', desc: 'Every person has one account across all of their tickets, receipts, payment plans, letters and documents.' },
+  { name: 'Payment plans', desc: 'Money is applied the way the court\'s own policy says, oldest ticket first, and new tickets fold into an existing plan.' },
+  { name: 'Overnight check', desc: 'An overnight check catches missed payments and drafts the letter.' },
+  { name: 'Clerk review first', desc: 'Nothing goes to the state until a clerk has reviewed it.' },
+  { name: 'Blocked by rule', desc: 'Items the law does not allow, like a license suspension over a parking ticket, are blocked before anyone has to think about them.' },
+];
+---
+
+<Base title={title} description={description} fileNo="SAVOI-005-003" date="2026.12.02" classification="CASE FILE · IN EVALUATION">
+  <section class="section section-dark page-hero">
+    <div class="container">
+      <div class="page-meta label">FILE 05 · CASE FILE 003</div>
+      <h1 class="page-title reveal">A Municipal Court</h1>
+      <p class="page-subtitle reveal">City court, United States</p>
+      <div class="case-stamp-wrap">
+        <span class="stamp stamp-animate">In Evaluation</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENT FILE -->
+  <section class="section paper-texture">
+    <div class="container">
+      <div class="rule-label reveal"><span>§ 01 · Client Dossier</span></div>
+      <div class="client-grid">
+        <div class="client-field reveal">
+          <div class="label client-field-label">CLIENT</div>
+          <div class="client-field-value">A city municipal court<br /><span class="client-anon">Name withheld.</span></div>
+        </div>
+        <div class="client-field reveal">
+          <div class="label client-field-label">SYSTEM SCOPE</div>
+          <div class="client-field-value">Case management for the clerk's office, cashier, bench and court administration. Running on sample data while the court evaluates it.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHALLENGE -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="rule-label reveal"><span>§ 02 · The Challenge</span></div>
+      <div class="challenge-layout">
+        <div class="challenge reveal">
+          <p class="challenge-text">
+            The court ran on a vendor system that almost fit and about eight spreadsheets that
+            filled the gaps. Payment plans were tracked by hand, missed payments got caught when
+            someone remembered, and every item sent to the state for a license matter had to be
+            checked against rules that lived in people's heads.
+          </p>
+        </div>
+        <aside class="annotation margin-note reveal">
+          <div class="label margin-note-k">Margin note</div>
+          About eight spreadsheets filling the gaps beside the vendor system.
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION -->
+  <section class="section paper-texture">
+    <div class="container">
+      <div class="rule-label reveal"><span>§ 03 · The Solution</span></div>
+      <div class="solution reveal">
+        <p class="solution-text">
+          We sat with the clerks and the court administrator, walked their procedures line by
+          line, and wrote down how the court actually works before building anything. The result
+          is a working system the court can try on sample data:
+        </p>
+        <ul class="deliverable-list">
+          {deliverables.map((d) => (
+            <li class="deliverable">
+              <span class="deliverable-name">{d.name}</span>
+              <span class="deliverable-desc">{d.desc}</span>
+            </li>
+          ))}
+        </ul>
+        <p class="solution-text">
+          Each role gets its own home screen, from the cashier's window to a tablet on the bench,
+          and every change to a record is kept in an audit log. A clerk assistant drafts letters
+          and notes, and a person approves anything before it goes out.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- UNDER THE HOOD -->
+  <section class="section paper-texture">
+    <div class="container">
+      <div class="rule-label reveal"><span>§ 03.A · Under the Hood</span></div>
+      <div class="hood-grid hood-grid-3">
+        <div class="hood reveal">
+          <div class="hood-k label">WHO IT SERVES</div>
+          <div class="hood-v">Clerks, cashier, bench and administrator, each with their own screen.</div>
+        </div>
+        <div class="hood reveal">
+          <div class="hood-k label">WHAT IT DECIDES ON ITS OWN</div>
+          <div class="hood-v">Nothing that changes a person's record. It drafts and a person approves.</div>
+        </div>
+        <div class="hood reveal">
+          <div class="hood-k label">WHERE IT STANDS</div>
+          <div class="hood-v">In evaluation on sample data. No live connections to state or city systems yet.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY THIS MATTERS -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="rule-label reveal"><span>§ 04 · Why This Matters</span></div>
+      <div class="matters reveal">
+        <p class="matters-statement">
+          Court rules are written down in ordinances and procedures, but the way a clerk applies
+          them lives in habit. Putting that into tested code means the next clerk does not have to
+          learn it by accident.
+        </p>
+        <div class="matters-actions">
+          <a href="/contact" class="btn">Open a File on Your Operation</a>
+          <a href="/case-studies" class="matters-back label">← Back to the case files</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .page-hero { padding: 5rem 0 4rem; }
+  .page-meta { color: var(--file-tab); margin-bottom: 1rem; }
+  .page-title { font-size: clamp(2rem, 5vw, 3.5rem); font-weight: 800; margin-bottom: 1rem; }
+  .page-subtitle { font-size: 1.0625rem; color: var(--ink-faint); font-family: 'JetBrains Mono', monospace; letter-spacing: 0.02em; line-height: 1.7; }
+  .case-stamp-wrap { margin-top: 2rem; }
+  .diagram-wrap { max-width: 720px; margin: 0 auto; }
+
+  .client-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem 3rem;
+  }
+  .client-field { border-left: 2px solid var(--rule-2); padding-left: 1.25rem; }
+  .client-field-label { color: var(--classification); margin-bottom: 0.5rem; }
+  .client-field-value { font-size: 1rem; line-height: 1.55; }
+
+  .challenge { max-width: 720px; }
+  .challenge-text { font-size: 1.0625rem; line-height: 1.7; color: var(--paper); margin-bottom: 1.25rem; }
+  .challenge-list { margin: 1.25rem 0; }
+
+  .solution { max-width: 720px; }
+  .solution-text { font-size: 1.0625rem; line-height: 1.7; margin-bottom: 1.25rem; }
+  .solution-list { margin: 1.25rem 0 2rem; }
+  .solution-quote {
+    padding: 1rem 1.5rem;
+    margin-top: 2rem;
+    background: rgba(140,32,32,0.03);
+    border-top: 1px solid var(--classification-faint);
+    border-bottom: 1px solid var(--classification-faint);
+  }
+  .solution-quote-text {
+    font-size: 1.25rem;
+    font-style: italic;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0;
+    color: var(--ink);
+  }
+
+  .matters { max-width: 720px; }
+  .matters-text { font-size: 1.0625rem; line-height: 1.7; color: var(--paper); margin-bottom: 1.25rem; }
+  .matters-text em { color: var(--classification-soft); font-weight: 600; }
+
+  @media (max-width: 700px) {
+    .client-grid { grid-template-columns: 1fr; }
+  }
+  .matters-link-line { font-family: 'JetBrains Mono', monospace; font-size: 0.8125rem; margin-top: 1.5rem; }
+  .matters-headline { font-size: clamp(1.75rem, 3.5vw, 2.75rem); font-weight: 700; line-height: 1.12; margin: 1.5rem 0 1.75rem; }
+  .matters-accent { color: var(--classification-soft); font-style: italic; }
+  .hood-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem 3rem; margin-top: 1.5rem; }
+  .hood-k { color: var(--classification); margin-bottom: 0.5rem; }
+  .hood-v { font-size: 0.9375rem; line-height: 1.65; color: var(--ink-soft); }
+  .hood-note { margin-top: 2.5rem; padding-left: 1.25rem; border-left: 2px solid var(--rule); font-size: 0.875rem; font-family: 'JetBrains Mono', monospace; line-height: 1.6; color: var(--ink-muted); max-width: 620px; }
+  @media (max-width: 760px) { .hood-grid { grid-template-columns: 1fr; gap: 1.5rem; } }
+  .deliverable-list { list-style: none; padding: 0; margin: 1.5rem 0; }
+  .deliverable { border-top: 1px solid var(--rule); padding: 1rem 0; display: grid; grid-template-columns: 200px 1fr; gap: 1.5rem; }
+  .deliverable:last-child { border-bottom: 1px solid var(--rule); }
+  .deliverable-name { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--classification); padding-top: 0.15rem; }
+  .deliverable-desc { font-size: 0.9375rem; line-height: 1.6; color: var(--ink-soft); }
+  @media (max-width: 700px) { .deliverable { grid-template-columns: 1fr; gap: 0.35rem; } }
+  .client-anon { font-family: 'JetBrains Mono', monospace; font-size: 0.6875rem; color: var(--ink-muted); font-weight: 400; letter-spacing: 0.04em; }
+  .challenge-layout { display: grid; grid-template-columns: minmax(0, 720px) 220px; gap: 3rem; align-items: start; }
+  .margin-note { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; line-height: 1.6; padding-left: 1rem; border-left: 2px solid var(--file-tab); }
+  .margin-note-k { color: var(--file-tab); margin-bottom: 0.5rem; }
+  .hood-grid-3 { grid-template-columns: repeat(3, 1fr); }
+  .matters-statement { font-size: clamp(1.375rem, 2.6vw, 1.875rem); line-height: 1.35; font-weight: 600; color: var(--paper); margin: 1.5rem 0 2.5rem; }
+  .matters-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; }
+  .matters-back { color: var(--ink-faint); text-decoration: none; }
+  @media (max-width: 860px) {
+    .challenge-layout { grid-template-columns: 1fr; gap: 1.5rem; }
+    .hood-grid-3 { grid-template-columns: 1fr; }
+  }
+</style>
